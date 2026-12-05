@@ -8,9 +8,13 @@ two honest lines: what it covers, and why it is worth your time.
 
 ## Features
 
-- 37 references across 8 subjects: foundations, orbital mechanics, rocket
-  propulsion, spacecraft design, space science, history, free courses, and
-  databases.
+- 53 references across 7 shelves: foundations, orbital mechanics, rocket
+  propulsion, spacecraft design, space science, history, and tools & archives.
+  Shelves are ordered by size, biggest first.
+- Free courses sit on the subject shelf they belong to, tagged as a course,
+  not in a separate bucket.
+- 33 of the references are free to read legally: open textbooks, MIT
+  OpenCourseWare, NASA and FAA handbooks, public archives and preprints.
 - Live search and category filters.
 - Bilingual: every English text can show its Arabic translation beside it
   (toggle in the header). Built to accept more languages.
@@ -29,6 +33,6 @@ Open `index.html`, find the `REFERENCES` array, and copy any block:
 ```
 
 `cat` is one of: foundations, orbits, propulsion, spacecraft, sci, history,
-courses, databases. Commit and GitHub Pages redeploys automatically.
+tools. Commit and GitHub Pages redeploys automatically.
 
 Curated by Abdulrahman Rashwan.
