@@ -79,6 +79,8 @@ main{max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
 .filters button:hover{border-color:var(--accent);color:var(--ink)}
 .filters button.active{background:var(--accent);border-color:var(--accent);color:#0a0c12;font-weight:600}
 .filters button .far{font-family:var(--arabic);font-size:.78rem}
+.filters button.free-toggle{border-style:dashed}
+.filters button.free-toggle.active{border-style:solid}
 .count{color:var(--dim);font-size:.82rem;text-align:center;margin-bottom:1.6rem;font-family:var(--mono)}
 .count .ar{display:inline;font-family:var(--arabic)}
 
@@ -242,6 +244,7 @@ const UI = {
   footer:        { en: "Periapsis · Curated by Abdulrahman Rashwan · Built with plain HTML, CSS and JS · Hosted on GitHub Pages",
                    ar: "Periapsis · بإشراف عبدالرحمن رشوان · مبني بـHTML وCSS وJS خالص · مستضاف على GitHub Pages" },
   allFilter:     { en: "All", ar: "الكل" },
+  freeOnly:      { en: "Free only", ar: "مجاني بس" },
   openRef:       { en: "Open reference &rarr;", ar: "افتح المرجع" },
   refWord:       { en: "references", ar: "مرجع" },
   refWordOne:    { en: "reference", ar: "مرجع واحد" },
@@ -543,6 +546,7 @@ const REFERENCES = [
   const toggleEl = document.getElementById("lang-toggle");
 
   let activeCat = "all";
+  let freeOnly = false;
   let mode = "en";
   try { mode = localStorage.getItem("periapsis-lang") || "en"; } catch (e) {}
   if (!LANGUAGES.some(l => l.code === mode)) mode = "en";
@@ -580,7 +584,7 @@ const REFERENCES = [
 
   function buildFilters() {
     const bi = isBilingual();
-    const counts = { all: REFERENCES.length };
+    const counts = { all: REFERENCES.length, free: REFERENCES.filter(r => r.free).length };
     REFERENCES.forEach(r => { counts[r.cat] = (counts[r.cat] || 0) + 1; });
     const make = (id, label, labelAr) => {
       const b = document.createElement("button");
@@ -596,6 +600,14 @@ const REFERENCES = [
     const shelves = CATEGORIES.filter(c => counts[c.id]).slice();
     shelves.sort((x, y) => (counts[y.id] - counts[x.id]) || (CATEGORIES.indexOf(x) - CATEGORIES.indexOf(y)));
     shelves.forEach(c => make(c.id, c.label, c.label_ar));
+
+    // free-only toggle: works with the shelves and the search box, not instead of them
+    const fb = document.createElement("button");
+    fb.className = "free-toggle" + (freeOnly ? " active" : "");
+    fb.setAttribute("aria-pressed", freeOnly ? "true" : "false");
+    fb.innerHTML = (bi ? UI.freeOnly.en + ' <span class="far">' + UI.freeOnly.ar + "</span>" : UI.freeOnly.en) + " · " + counts.free;
+    fb.addEventListener("click", () => { freeOnly = !freeOnly; render(); });
+    filtersEl.appendChild(fb);
   }
 
   function matches(r, q) {
@@ -630,15 +642,18 @@ const REFERENCES = [
     buildFilters();
     const bi = isBilingual();
     const q = searchEl.value.trim();
-    const list = REFERENCES.filter(r => (activeCat === "all" || r.cat === activeCat) && matches(r, q));
+    const list = REFERENCES.filter(r =>
+      (activeCat === "all" || r.cat === activeCat) && (!freeOnly || r.free) && matches(r, q));
     grid.innerHTML = "";
     list.forEach(r => grid.appendChild(card(r)));
     let en = list.length + " " + (list.length === 1 ? UI.refWordOne.en : UI.refWord.en) +
       (activeCat !== "all" ? " " + UI.inCat.en + " " + catLabel(activeCat) : "") +
+      (freeOnly ? " · " + UI.freeOnly.en.toLowerCase() : "") +
       (q ? ' ' + UI.matching.en + ' "' + q + '"' : "");
     if (bi) {
       const ar = list.length + " " + UI.refWord.ar +
         (activeCat !== "all" ? " " + UI.inCat.ar + " " + catLabelAr(activeCat) : "") +
+        (freeOnly ? " · " + UI.freeOnly.ar : "") +
         (q ? ' ' + UI.matching.ar + ' «' + q + '»' : "");
       en += ' <span class="ar" dir="rtl">' + ar + "</span>";
     }
