@@ -1,3 +1,6 @@
+[1] README.md — raw.githubusercontent.com
+https://raw.githubusercontent.com/mero20041-sketch/periapsis/main/README.md
+
 # Periapsis — The Aerospace Reference Library
 
 A curated library of the best aerospace and astronautics references — textbooks,
@@ -8,11 +11,11 @@ two honest lines: what it covers, and why it is worth your time.
 
 ## Features
 
-- 29 references across 7 subjects: foundations, orbital mechanics, rocket
-  propulsion, spacecraft design, history, free courses, and databases.
+- 30 references across 7 subjects: foundations, orbital mechanics, rocket
+ propulsion, spacecraft design, history, free courses, and databases.
 - Live search and category filters.
 - Bilingual: every English text can show its Arabic translation beside it
-  (toggle in the header). Built to accept more languages.
+ (toggle in the header). Built to accept more languages.
 - One single `index.html` file — plain HTML, CSS and JS, no build step.
 
 ## Adding a reference
