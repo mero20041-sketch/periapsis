@@ -8,8 +8,9 @@ two honest lines: what it covers, and why it is worth your time.
 
 ## Features
 
-- 31 references across 7 subjects: foundations, orbital mechanics, rocket
-  propulsion, spacecraft design, history, free courses, and databases.
+- 34 references across 8 subjects: foundations, orbital mechanics, rocket
+  propulsion, spacecraft design, space science, history, free courses, and
+  databases.
 - Live search and category filters.
 - Bilingual: every English text can show its Arabic translation beside it
   (toggle in the header). Built to accept more languages.
@@ -27,7 +28,7 @@ Open `index.html`, find the `REFERENCES` array, and copy any block:
   url: "https://..." },
 ```
 
-`cat` is one of: foundations, orbits, propulsion, spacecraft, history,
+`cat` is one of: foundations, orbits, propulsion, spacecraft, sci, history,
 courses, databases. Commit and GitHub Pages redeploys automatically.
 
 Curated by Abdulrahman Rashwan.
