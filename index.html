@@ -205,6 +205,7 @@ const CATEGORIES = [
   { id: "orbits",      label: "Orbits & Astrodynamics",      label_ar: "الميكانيكا المدارية" },
   { id: "propulsion",  label: "Rocket Propulsion",           label_ar: "الدفع الصاروخي" },
   { id: "spacecraft",  label: "Spacecraft Design & Systems", label_ar: "تصميم المركبات الفضائية" },
+  { id: "sci",         label: "Space Science",               label_ar: "علوم الفضاء" },
   { id: "history",     label: "History & Case Studies",      label_ar: "التاريخ ودراسات الحالة" },
   { id: "courses",     label: "Free Courses",                label_ar: "كورسات مجانية" },
   { id: "databases",   label: "Databases & Archives",        label_ar: "قواعد البيانات والأرشيف" }
@@ -220,8 +221,8 @@ const UI = {
   flightplanLede:{ en: "This library launches small and grows in stages.", ar: "هذه المكتبة تنطلق صغيرة وتكبر على مراحل." },
   phase1tag:     { en: "Phase 1 · Now", ar: "المرحلة ١ · الآن" },
   phase1title:   { en: "The core shelf", ar: "الرف الأساسي" },
-  phase1desc:    { en: "31 hand-picked references across seven subjects, each with a two-line explanation. Hosted free on GitHub Pages.",
-                   ar: "31 مرجعًا مختارًا بعناية في سبعة أقسام، كل واحد بشرح من سطرين. استضافة مجانية على GitHub Pages." },
+  phase1desc:    { en: "34 hand-picked references across eight subjects, each with a two-line explanation. Hosted free on GitHub Pages.",
+                   ar: "34 مرجعًا مختارًا بعناية في ثمانية أقسام، كل واحد بشرح من سطرين. استضافة مجانية على GitHub Pages." },
   phase2tag:     { en: "Phase 2 · Next", ar: "المرحلة ٢ · التالي" },
   phase2title:   { en: "Reading paths", ar: "مسارات قراءة" },
   phase2desc:    { en: "Guided sequences — \"zero to orbital mechanics\" or \"how a rocket works, end to end\" — that order the references into a course you can actually follow.",
@@ -338,6 +339,23 @@ const REFERENCES = [
     desc: "How NASA takes a mission from idea to launch: requirements, trade studies, reviews, verification. Free PDF, straight from the source. Read it and you speak NASA's language.",
     desc_ar: "كيف تأخذ ناسا المهمة من فكرة إلى إطلاق: المتطلبات ودراسات المقايضة والمراجعات والتحقق. ملف PDF مجاني من المصدر مباشرة. اقرأه وستتكلم لغة ناسا.",
     url: "https://www.nasa.gov/reference/systems-engineering-handbook/" },
+
+  // ---- Space Science ----
+  { cat: "sci", type: "Reference", level: "Beginner", free: false,
+    title: "The Cambridge Guide to the Solar System", who: "Kenneth R. Lang",
+    desc: "A planet-by-planet reference to everything out there: atmospheres, moons, rings, asteroids and comets, with the mission results and the numbers behind each. The quickest way to get a destination's facts straight before you design anything for it.",
+    desc_ar: "مرجع لكل ما في النظام الشمسي، كوكبًا بكوكب: الأغلفة الجوية والأقمار والحلقات والكويكبات والمذنبات، مع نتائج المهمات والأرقام وراء كل منها. أسرع طريقة تضبط بها معلومات أي وجهة قبل أن تصمم لها شيئًا.",
+    url: "https://www.cambridge.org/core/books/cambridge-guide-to-the-solar-system/7F8F5B04C316C477C30565255D403F3B" },
+  { cat: "sci", type: "Textbook", level: "Advanced", free: false,
+    title: "Stellar Structure and Evolution", who: "Rudolf Kippenhahn, Alfred Weigert & Achim Weiss",
+    desc: "The standard graduate text on how a star works: the equations of stellar structure, energy transport, nuclear burning, and the evolution tracks that carry a star from birth to white dwarf or supernova. The book almost every astrophysics course on stars is built on.",
+    desc_ar: "الكتاب الجامعي المعياري في كيف يعمل النجم: معادلات البنية النجمية، وانتقال الطاقة، والاحتراق النووي، ومسارات التطور التي تنقل النجم من مولده إلى قزم أبيض أو مستعر أعظم. الكتاب الذي يُبنى عليه كل مقرر تقريبًا في فيزياء النجوم.",
+    url: "https://link.springer.com/book/10.1007/978-3-642-30304-3" },
+  { cat: "sci", type: "Textbook", level: "Advanced", free: false,
+    title: "Modern Cosmology", who: "Scott Dodelson & Fabian Schmidt",
+    desc: "Graduate cosmology from the equations up: the expanding universe, the cosmic microwave background, inflation, and how structure grew into galaxies. It teaches you to compute cosmology, not just read about it.",
+    desc_ar: "علم الكون في الدراسات العليا من المعادلات: الكون المتمدد، وإشعاع الخلفية الميكروي، والتضخم، وكيف نما البناء إلى مجرات. يعلّمك أن تحسب علم الكون لا أن تقرأ عنه فقط.",
+    url: "https://shop.elsevier.com/books/modern-cosmology/dodelson/978-0-12-815948-4" },
 
   // ---- History & Case Studies ----
   { cat: "history", type: "Book", level: "Beginner", free: false,
