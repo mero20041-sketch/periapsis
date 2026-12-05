@@ -16,6 +16,8 @@ two honest lines: what it covers, and why it is worth your time.
 - 33 of the references are free to read legally: open textbooks, MIT
   OpenCourseWare, NASA and FAA handbooks, public archives and preprints.
 - Live search and category filters.
+- A "Free only" toggle (مجاني بس) narrows the library to the free and
+  open-access references, and works together with the shelves and the search.
 - Bilingual: every English text can show its Arabic translation beside it
   (toggle in the header). Built to accept more languages.
 - One single `index.html` file — plain HTML, CSS and JS, no build step.
