@@ -8,7 +8,7 @@ two honest lines: what it covers, and why it is worth your time.
 
 ## Features
 
-- 35 references across 8 subjects: foundations, orbital mechanics, rocket
+- 36 references across 8 subjects: foundations, orbital mechanics, rocket
   propulsion, spacecraft design, space science, history, free courses, and
   databases.
 - Live search and category filters.
