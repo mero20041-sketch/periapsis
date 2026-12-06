@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://web.resource.org/cc/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://inkscape.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.0"
+   x="0.0000000"
+   y="0.0000000"
+   width="437.50000"
+   height="337.50000"
+   id="svg2728"
+   sodipodi:version="0.32"
+   inkscape:version="0.42"
+   sodipodi:docname="Celestial Sphere.svg"
+   sodipodi:docbase="/Users/bbrondel/Teaching/Illustrations">
+  <metadata
+     id="metadata9019">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     inkscape:window-height="509"
+     inkscape:window-width="688"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     inkscape:zoom="1.0192593"
+     inkscape:cx="218.75000"
+     inkscape:cy="168.75000"
+     inkscape:window-x="277"
+     inkscape:window-y="100"
+     inkscape:current-layer="svg2728" />
+  <defs
+     id="defs2730">
+    <linearGradient
+       id="linearGradient5427">
+      <stop
+         style="stop-color:#0000a2;stop-opacity:1.0000000"
+         offset="0.0000000"
+         id="stop5429" />
+      <stop
+         style="stop-color:#000022;stop-opacity:0.90625000"
+         offset="1.0000000"
+         id="stop5431" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient5419">
+      <stop
+         style="stop-color:#000000;stop-opacity:1.0000000"
+         offset="0.0000000"
+         id="stop5421" />
+      <stop
+         style="stop-color:#6a6a67;stop-opacity:1.0000000"
+         offset="1.0000000"
+         id="stop5423" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient5354">
+      <stop
+         style="stop-color:#06b5ca;stop-opacity:1.0000000"
+         offset="0.0000000"
+         id="stop5356" />
+      <stop
+         style="stop-color:#0606ff;stop-opacity:1.0000000"
+         offset="1.0000000"
+         id="stop5358" />
+    </linearGradient>
+    <radialGradient
+       cx="254.12878"
+       cy="255.25862"
+       r="294.37677"
+       fx="254.12878"
+       fy="255.25862"
+       id="radialGradient5360"
+       xlink:href="#linearGradient5354"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.984518,0.175285,-0.155881,0.875536,43.72457,-12.79139)" />
+    <linearGradient
+       id="linearGradient5362">
+      <stop
+         style="stop-color:#2ccf11;stop-opacity:1.0000000"
+         offset="0.0000000"
+         id="stop5364" />
+      <stop
+         style="stop-color:#176711;stop-opacity:1.0000000"
+         offset="1.0000000"
+         id="stop5366" />
+    </linearGradient>
+    <radialGradient
+       cx="324.14835"
+       cy="326.45697"
+       r="302.60486"
+       fx="324.14835"
+       fy="326.45697"
+       id="radialGradient5370"
+       xlink:href="#linearGradient5362"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.000000,-1.651146e-16,-8.089068e-17,0.998768,-3.257994e-17,0.402269)" />
+    <linearGradient
+       id="linearGradient5133">
+      <stop
+         style="stop-color:#00e5ff;stop-opacity:1.0000000"
+         offset="0.0000000"
+         id="stop5135" />
+      <stop
+         style="stop-color:#0000ff;stop-opacity:1.0000000"
+         offset="1.0000000"
+         id="stop5137" />
+    </linearGradient>
+    <linearGradient
+       x1="111.35716"
+       y1="747.30365"
+       x2="463.50000"
+       y2="877.13971"
+       id="linearGradient5425"
+       xlink:href="#linearGradient5419"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       cx="311.42929"
+       cy="502.26974"
+       r="202.85786"
+       fx="311.42929"
+       fy="502.26974"
+       id="radialGradient5433"
+       xlink:href="#linearGradient5427"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.000000,0.000000,0.000000,0.500454,-5.329071e-15,250.9068)" />
+  </defs>
+  <g
+     id="layer1">
+    <g
+       transform="matrix(0.762089,0.000000,0.000000,0.762089,-10.37227,-134.0135)"
+       id="g5536">
+      <path
+         d="M 514.28571,400.93362 C 514.28571,512.91077 423.40570,603.79077 311.42856,603.79077 C 199.45141,603.79077 108.57141,512.91077 108.57141,400.93362 C 108.57141,400.95647 515.19789,401.83659 514.28562,400.74870"
+         transform="matrix(0.985915,0.000000,0.000000,1.000000,-7.042183,0.000000)"
+         style="font-size:20.142357px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.88972%;writing-mode:lr-tb;text-anchor:middle;fill:url(#radialGradient5433);fill-opacity:1.0000000;fill-rule:evenodd;stroke:#000000;stroke-width:3.3000000;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4.0000000;stroke-opacity:1.0000000;font-family:Arial"
+         id="path2736" />
+      <path
+         d="M 100.50080,400.92013 C 100.50080,288.94298 190.10077,198.06298 300.50071,198.06298 C 410.90066,198.06298 500.50062,288.94298 500.50062,400.92013 M 500.50062,400.92013 C 500.50062,400.89728 99.601470,400.01716 100.50089,401.10505"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:none;fill-opacity:1.0000000;fill-rule:evenodd;stroke:#ff0000;stroke-width:2.0000000;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4.0000000;stroke-dasharray:none;stroke-opacity:1.0000000;font-family:Arial"
+         id="path5459" />
+      <path
+         d="M 502.85715,786.64789 A 207.14285,80.000000 0 1 1 502.85706,786.57496"
+         transform="matrix(0.965517,0.000000,0.000000,0.762500,14.48277,-194.2426)"
+         style="font-size:23.309347px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:145.68342%;writing-mode:lr-tb;text-anchor:middle;opacity:1.0000000;fill:url(#linearGradient5425);fill-opacity:1.0000000;fill-rule:evenodd;stroke:#ff0000;stroke-width:2.7166283;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4.0000000;stroke-dasharray:none;stroke-opacity:1.0000000;font-family:Arial"
+         id="path4390" />
+      <path
+         d="M 294.11255,344.64841 C 294.11255,344.64841 424.69161,236.78600 448.03073,264.38107 C 473.57639,294.58505 339.79149,447.99261 319.93108,467.05611 C 300.07068,486.11960 193.81749,576.42036 168.99197,554.34684"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:none;fill-opacity:0.75000000;fill-rule:evenodd;stroke:#ff0000;stroke-width:2.2957859;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4.0000000;stroke-dasharray:none;stroke-opacity:1.0000000;font-family:Arial"
+         id="path5125" />
+      <text
+         x="-86.709274"
+         y="561.98633"
+         transform="matrix(0.590186,-0.807267,0.807267,0.590186,0.000000,0.000000)"
+         style="font-size:20.000019px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5387"
+         xml:space="preserve"><tspan
+           style="font-size:20.000019px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:124.99999%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;font-family:Arial"
+           id="tspan5389">Equator</tspan></text>
+      <path
+         d="M 299.50936,403.36218 L 300.01099,197.36218"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:none;fill-opacity:0.75000000;fill-rule:evenodd;stroke:#ff0000;stroke-width:2.3000000;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4.0000000;stroke-dasharray:none;stroke-opacity:1.0000000;font-family:Arial"
+         id="path5394" />
+      <text
+         transform="translate(-18.00000,-10.00000)"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5396"
+         xml:space="preserve"><textpath
+           xlink:href="#path5400"
+           id="textPath5402"><tspan
+             style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial"
+             id="tspan5398">Horizon</tspan></textpath></text>
+      <path
+         d="M 400.00000,490.36218 C 433.00000,487.36218 470.00000,475.36218 485.00000,467.36218 C 500.00000,459.36218 500.00000,459.36218 500.00000,459.36218"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:none;fill-opacity:0.75000000;fill-rule:evenodd;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="path5400" />
+      <path
+         d="M 372.77870,462.18984 L 138.52904,280.88023"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:none;fill-opacity:0.75000000;fill-rule:evenodd;stroke:#ff0000;stroke-width:3.3360970;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4.0000000;stroke-dasharray:none;stroke-opacity:1.0000000;font-family:Arial"
+         id="path5409" />
+      <text
+         x="336.75916"
+         y="132.92174"
+         transform="matrix(0.789750,0.613429,-0.613429,0.789750,0.000000,0.000000)"
+         style="font-size:19.999998px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5411"
+         xml:space="preserve"><tspan
+           x="336.75916"
+           y="132.92174"
+           id="tspan5413">Pole</tspan></text>
+      <text
+         x="-247.19781"
+         y="294.27563"
+         transform="matrix(-8.687012e-17,-1.000000,1.000000,-8.687012e-17,0.000000,0.000000)"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5415"
+         xml:space="preserve"><tspan
+           x="-247.19781"
+           y="294.27563"
+           id="tspan5417">Zenith</tspan></text>
+      <text
+         x="60"
+         y="411.36218"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#007c00;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5435"
+         xml:space="preserve"><tspan
+           x="60"
+           y="411.36218"
+           id="tspan5437">North</tspan></text>
+      <text
+         x="538"
+         y="408.36218"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#007c00;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5439"
+         xml:space="preserve"><tspan
+           x="538"
+           y="408.36218"
+           id="tspan5441">South</tspan></text>
+      <text
+         x="339.94437"
+         y="490.91217"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#007c00;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5443"
+         xml:space="preserve"><tspan
+           x="339.94437"
+           y="490.91217"
+           id="tspan5445">West</tspan></text>
+      <text
+         x="276"
+         y="339.36218"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#007c00;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5447"
+         xml:space="preserve"><tspan
+           x="276"
+           y="339.36218"
+           id="tspan5449">East</tspan></text>
+      <path
+         d="M 64.000000,309.86218 A 4.5000000,4.5000000 0 1 1 63.850762,308.71289"
+         transform="translate(260.7500,156.2500)"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;opacity:1.0000000;fill:#007c00;fill-opacity:1.0000000;fill-rule:evenodd;stroke:none;stroke-width:2.3000000;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4.0000000;stroke-dasharray:none;stroke-opacity:1.0000000;font-family:Arial"
+         id="path5453" />
+      <path
+         d="M 64.000000,309.86218 A 4.5000000,4.5000000 0 1 1 63.850762,308.71289"
+         transform="translate(232.7500,35.25000)"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;opacity:1.0000000;fill:#007c00;fill-opacity:1.0000000;fill-rule:evenodd;stroke:none;stroke-width:2.3000000;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4.0000000;stroke-dasharray:none;stroke-opacity:1.0000000;font-family:Arial"
+         id="path5455" />
+      <g
+         transform="matrix(2.665742e-2,-4.470869e-2,4.470869e-2,2.665742e-2,275.9101,410.6519)"
+         style="font-size:384.22589px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:2401.4118%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial"
+         id="g5372">
+        <path
+           d="M 252.74217,619.51630 C 137.31298,589.25349 52.528799,501.11594 28.150388,386.04155 C 14.438418,321.31640 22.079683,257.68718 50.981542,195.92533 C 101.10636,88.811058 204.36156,24.125626 325.06095,24.225079 C 433.95623,24.314806 518.93743,70.786106 579.45164,163.33669 C 614.11978,216.35811 627.05137,260.57617 626.74801,325.06095 C 626.39208,400.73159 606.10116,459.59612 561.39167,514.66142 C 486.42306,606.99465 363.83201,648.64145 252.74217,619.51630 z "
+           style="font-size:384.22589px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:2401.4118%;writing-mode:lr-tb;text-anchor:middle;fill:url(#radialGradient5370);fill-opacity:1.0000000;font-family:Arial"
+           id="path5327" />
+        <path
+           d="M 232.74898,605.22099 C 180.29231,587.40207 146.40082,565.47454 108.20245,524.64038 C 3.3408809,412.54303 4.1923839,235.62349 110.13251,123.62696 C 152.27721,79.072928 189.49024,57.152036 247.61666,42.639881 C 299.39658,29.712224 343.92259,27.731607 384.95221,36.530884 C 424.11840,44.930530 481.93292,73.893264 507.62038,97.982680 C 523.99205,113.33585 525.96141,116.50891 515.11845,110.06368 C 478.49918,88.296576 353.68802,71.148418 327.62608,84.303573 C 320.01411,88.145819 298.73824,90.396900 275.15359,89.855379 L 235.48437,88.944553 L 226.05133,107.18088 C 219.92462,119.02529 212.29776,126.02937 204.29171,127.16371 C 188.77042,129.36286 174.04838,142.24838 174.04838,153.63432 C 174.04838,158.42678 157.05820,176.29255 136.29243,193.33603 C 105.64791,218.48747 96.970195,228.92095 90.220798,248.72935 C 79.519475,280.13601 79.749884,291.02931 91.705477,318.92057 C 103.48017,346.38981 119.00089,358.33490 142.91807,358.33490 C 169.08131,358.33490 199.64373,380.95247 199.64373,400.31444 C 199.64373,408.55993 204.58269,426.78716 210.61919,440.81939 C 220.46642,463.70990 220.91023,468.40632 214.93661,486.50657 C 209.05332,504.33311 209.41428,509.21305 218.03859,528.44375 C 223.40661,540.41341 234.37209,557.71443 242.40635,566.89042 C 255.33088,581.65156 260.03676,583.57398 283.24627,583.57398 C 308.69768,583.57398 310.33494,582.65982 338.25523,552.85956 C 354.08246,535.96663 369.60128,522.14514 372.74149,522.14514 C 382.19077,522.14514 389.05713,503.74896 388.15939,480.83791 C 387.38211,461.00128 389.35491,457.43698 412.49702,436.86660 C 454.16777,399.82663 461.36181,392.24723 469.25402,377.06938 C 478.57736,359.13925 474.95784,348.09676 459.75735,348.09676 C 451.07517,348.09676 455.29522,343.68304 476.89580,330.17179 C 504.37532,312.98325 519.56876,292.05857 516.02324,276.28481 C 513.30430,264.18859 532.79844,264.80703 546.32896,277.24625 C 553.49673,283.83591 564.78008,301.32126 571.40308,316.10257 C 578.02609,330.88389 585.47996,342.97769 587.96727,342.97769 C 590.45462,342.97769 594.00296,329.73210 595.85253,313.54304 C 602.67927,253.78922 616.01209,257.33258 618.62133,319.59412 C 624.03081,448.67620 539.60859,566.82751 413.50204,606.66457 C 355.44663,625.00425 289.43643,624.47709 232.74898,605.22099 z M 425.36314,534.16564 C 431.37224,524.44268 435.04783,515.24658 433.53111,513.72985 C 427.56377,507.76253 408.67763,518.58989 404.11329,530.59504 C 392.15174,562.05628 406.62296,564.48789 425.36314,534.16564 z M 404.40653,314.82280 C 404.40653,310.59957 405.31186,307.14420 406.41838,307.14420 C 407.52490,307.14420 409.75618,310.59957 411.37679,314.82280 C 412.99740,319.04604 412.09207,322.50141 409.36494,322.50141 C 406.63781,322.50141 404.40653,319.04604 404.40653,314.82280 z M 325.06095,206.86857 C 313.79899,202.66920 299.35434,200.53323 292.96172,202.12197 C 277.90051,205.86508 261.77795,197.04646 256.02668,181.91945 C 252.67588,173.10619 245.97068,169.00749 230.67637,166.42354 C 207.10818,162.44172 204.88112,157.65531 221.25903,146.18377 C 236.95447,135.19025 257.67167,136.21032 268.81666,148.52539 C 274.36423,154.65539 281.78307,157.68203 287.11394,155.99007 C 293.22137,154.05165 297.16941,156.57558 299.49590,163.90572 C 302.25348,172.59409 305.65947,174.06362 317.17645,171.53407 C 327.33834,169.30214 332.30027,170.63903 334.42729,176.18197 C 336.06952,180.46154 345.77880,187.45839 356.00350,191.73054 C 392.88284,207.13971 363.86298,221.33710 325.06095,206.86857 z M 348.09676,154.19890 C 348.09676,137.82822 381.62001,135.89270 394.58522,151.51481 C 399.56222,157.51173 396.23144,158.69117 374.31891,158.69117 C 359.89673,158.69117 348.09676,156.66965 348.09676,154.19890 z "
+           style="font-size:384.22589px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:2401.4118%;writing-mode:lr-tb;text-anchor:middle;fill:url(#radialGradient5360);fill-opacity:1.0000000;font-family:Arial"
+           id="path5325" />
+      </g>
+      <path
+         d="M 64.000000,309.86218 A 4.5000000,4.5000000 0 1 1 63.850762,308.71289"
+         transform="translate(440.2500,93.00000)"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;opacity:1.0000000;fill:#007c00;fill-opacity:1.0000000;fill-rule:evenodd;stroke:none;stroke-width:2.3000000;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4.0000000;stroke-dasharray:none;stroke-opacity:1.0000000;font-family:Arial"
+         id="path5451" />
+      <path
+         d="M 64.000000,309.86218 A 4.5000000,4.5000000 0 1 1 63.850762,308.71289"
+         transform="translate(40.50000,93.50000)"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;opacity:1.0000000;fill:#007c00;fill-opacity:1.0000000;fill-rule:evenodd;stroke:none;stroke-width:2.3000000;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4.0000000;stroke-dasharray:none;stroke-opacity:1.0000000;font-family:Arial"
+         id="path5457" />
+      <path
+         d="M 88.166522,324.62798 C 93.651800,280.34371 128.83557,225.60360 177.87720,211.21882"
+         style="fill:none;fill-opacity:0.75000000;fill-rule:evenodd;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000"
+         id="path5465" />
+      <text
+         transform="matrix(0.955968,0.293469,-0.293469,0.955968,148.5216,-55.41916)"
+         style="font-size:20.000000px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5467"
+         xml:space="preserve"><textpath
+           xlink:href="#path5465"
+           id="textPath5471"><tspan
+             style="fill:#ff0000;fill-opacity:1.0000000"
+             id="tspan5469">Meridian</tspan></textpath></text>
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-size:16.788586px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+     x="166.82855"
+     y="199.73463"
+     id="text9025"
+     sodipodi:linespacing="125.00000%"
+     transform="matrix(0.982188,0.187900,-0.187900,0.982188,0.000000,0.000000)"><tspan
+       sodipodi:role="line"
+       id="tspan9027"
+       x="166.82855"
+       y="199.73463">Horizon</tspan></text>
+<g transform="translate(0,11)"><text
+         x="-86.709274"
+         y="561.98633"
+         transform="matrix(0.590186,-0.807267,0.807267,0.590186,0.000000,0.000000)"
+         style="font-family:Cairo,Arial,sans-serif;font-size:15.60px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5387"
+         xml:space="preserve">خط الاستواء</text></g>
+<g transform="translate(0,11)"><text
+         transform="translate(-18.00000,-10.00000)"
+         style="font-family:Cairo,Arial,sans-serif;font-size:15.60px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5396"
+         xml:space="preserve">الأفق</text></g>
+<g transform="translate(0,11)"><text
+         x="336.75916"
+         y="132.92174"
+         transform="matrix(0.789750,0.613429,-0.613429,0.789750,0.000000,0.000000)"
+         style="font-family:Cairo,Arial,sans-serif;font-size:15.60px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5411"
+         xml:space="preserve">القطب</text></g>
+<g transform="translate(0,11)"><text
+         x="-247.19781"
+         y="294.27563"
+         transform="matrix(-8.687012e-17,-1.000000,1.000000,-8.687012e-17,0.000000,0.000000)"
+         style="font-family:Cairo,Arial,sans-serif;font-size:15.60px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5415"
+         xml:space="preserve">السَّمت</text></g>
+<g transform="translate(0,11)"><text
+         x="60"
+         y="411.36218"
+         style="font-family:Cairo,Arial,sans-serif;font-size:15.60px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#007c00;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5435"
+         xml:space="preserve">الشمال</text></g>
+<g transform="translate(0,11)"><text
+         x="538"
+         y="408.36218"
+         style="font-family:Cairo,Arial,sans-serif;font-size:15.60px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#007c00;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5439"
+         xml:space="preserve">الجنوب</text></g>
+<g transform="translate(0,11)"><text
+         x="339.94437"
+         y="490.91217"
+         style="font-family:Cairo,Arial,sans-serif;font-size:15.60px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#007c00;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5443"
+         xml:space="preserve">الغرب</text></g>
+<g transform="translate(0,11)"><text
+         x="276"
+         y="339.36218"
+         style="font-family:Cairo,Arial,sans-serif;font-size:15.60px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#007c00;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5447"
+         xml:space="preserve">الشرق</text></g>
+<g transform="translate(0,11)"><text
+         transform="matrix(0.955968,0.293469,-0.293469,0.955968,148.5216,-55.41916)"
+         style="font-family:Cairo,Arial,sans-serif;font-size:15.60px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+         id="text5467"
+         xml:space="preserve">خط الزوال</text></g>
+<g transform="translate(0,11)"><text
+     xml:space="preserve"
+     style="font-family:Cairo,Arial,sans-serif;font-size:13.10px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:125.00000%;writing-mode:lr-tb;text-anchor:middle;fill:#ff0000;fill-opacity:1.0000000;stroke:none;stroke-width:1.0000000px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1.0000000;font-family:Arial"
+     x="166.82855"
+     y="199.73463"
+     id="text9025"
+     sodipodi:linespacing="125.00000%"
+     transform="matrix(0.982188,0.187900,-0.187900,0.982188,0.000000,0.000000)">الأفق</text></g>
+</svg>
