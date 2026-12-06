@@ -26,6 +26,7 @@ window.PERIAPSIS_CATALOG = {
     { id: "ga-spectrum", num: "4.2", title: { en: "The Spectrum", ar: "الطيف" }, status: "live", words: 943, paras: 11 },
     { id: "ga-basic-astrophysics", num: "4.3", title: { en: "Basic Astrophysics", ar: "الفيزياء الفلكية الأساسية" }, status: "live", words: 2140, paras: 39 },
     { id: "ga-atomic-emission", num: "4.4", title: { en: "Atomic Emission and Absorption", ar: "الانبعاث والامتصاص الذري" }, status: "live", words: 242, paras: 5 },
-    { id: "ga-molecular-emission", num: "4.5", title: { en: "Molecular Emission and Absorption", ar: "الانبعاث والامتصاص الجزيئي" }, status: "live", words: 1629, paras: 16 }
+    { id: "ga-molecular-emission", num: "4.5", title: { en: "Molecular Emission and Absorption", ar: "الانبعاث والامتصاص الجزيئي" }, status: "live", words: 1629, paras: 16 },
+    { id: "ga-thermal-radiation", num: "4.6", title: { en: "Thermal Radiation", ar: "الإشعاع الحراري" }, status: "live", words: 270, paras: 2 }
   ]
 };
