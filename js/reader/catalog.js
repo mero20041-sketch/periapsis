@@ -23,6 +23,7 @@ window.PERIAPSIS_CATALOG = {
     { id: "ga-new-ideas-motion", num: "3.5", title: { en: "New Ideas About Motion", ar: "أفكار جديدة عن الحركة" }, status: "live", words: 19, paras: 1 },
     { id: "ga-kepler", num: "3.6", title: { en: "Order in Planetary Orbits", ar: "النظام في مدارات الكواكب" }, status: "live", words: 1372, paras: 23 },
     { id: "ga-light", num: "4.1", title: { en: "What is Light?", ar: "ما هو الضوء؟" }, status: "live", words: 4815, paras: 69 },
-    { id: "ga-spectrum", num: "4.2", title: { en: "The Spectrum", ar: "الطيف" }, status: "live", words: 943, paras: 11 }
+    { id: "ga-spectrum", num: "4.2", title: { en: "The Spectrum", ar: "الطيف" }, status: "live", words: 943, paras: 11 },
+    { id: "ga-basic-astrophysics", num: "4.3", title: { en: "Basic Astrophysics", ar: "الفيزياء الفلكية الأساسية" }, status: "live", words: 2140, paras: 39 }
   ]
 };
