@@ -97,6 +97,104 @@
   function applyStaticStrings() {
     const bi = isBilingual();
     document.querySelectorAll("[data-i18n]").forEach(el => {
+  const grid = document.getElementById("grid");
+  const filtersEl = document.getElementById("filters");
+  const searchEl = document.getElementById("search");
+  const countEl = document.getElementById("count");
+  const emptyEl = document.getElementById("empty");
+  const toggleEl = document.getElementById("lang-toggle");
+  const detailEl = document.getElementById("detail");
+  const readEl = document.getElementById("read");
+  const homeSections = Array.from(document.querySelectorAll("main > section")).filter(s => s.id !== "detail" && s.id !== "read");
+  const BASE_TITLE = document.title;
+
+  let activeCat = "all";
+  let freeOnly = false;
+  let mode = "en";
+  try { mode = localStorage.getItem("periapsis-lang") || "en"; } catch (e) {}
+  if (!LANGUAGES.some(l => l.code === mode)) mode = "en";
+
+  const isBilingual = () => (LANGUAGES.find(l => l.code === mode) || {}).bilingual === true;
+  const catOf = id => CATEGORIES.find(c => c.id === id) || {};
+  const catLabel = id => catOf(id).label || id;
+  const catLabelAr = id => catOf(id).label_ar || "";
+
+  // Publishers behind each source domain. Shown on the reference page.
+  const PUBLISHERS = {
+    "ocw.mit.edu": "MIT OpenCourseWare",
+    "openstax.org": "OpenStax, Rice University",
+    "archive.org": "Internet Archive",
+    "faa.gov": "Federal Aviation Administration",
+    "nasa.gov": "NASA",
+    "science.nasa.gov": "NASA Science",
+    "www1.grc.nasa.gov": "NASA Glenn Research Center",
+    "ntrs.nasa.gov": "NASA Technical Reports Server",
+    "images.nasa.gov": "NASA Image and Video Library",
+    "ssd.jpl.nasa.gov": "NASA JPL Solar System Dynamics",
+    "scixplorer.org": "NASA ADS, now SciX",
+    "celestrak.org": "CelesTrak",
+    "arxiv.org": "arXiv",
+    "aerospaceweb.org": "Aerospaceweb.org",
+    "link.springer.com": "Springer",
+    "cambridge.org": "Cambridge University Press",
+    "shop.elsevier.com": "Elsevier",
+    "wiley.com": "Wiley",
+    "routledge.com": "Routledge",
+    "mheducation.co.uk": "McGraw Hill",
+    "dev.mheducation.com": "McGraw Hill",
+    "shop.hachettebookgroup.com": "Hachette Book Group",
+    "microcosmpress.com": "Microcosm Press",
+    "spacepropulsionanalysisanddesign.com": "Space Technology Series",
+    "spacetechnologyseries.com": "Space Technology Series",
+    "arc.aiaa.org": "AIAA",
+    "coursera.org": "Coursera",
+    "tsiolkovsky.org": "Tsiolkovsky.org, NASA translation"
+  };
+  const hostOf = url => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
+  const publisherOf = url => PUBLISHERS[hostOf(url)] || hostOf(url);
+
+  // Sources that let another site frame their pages: checked against each host's
+  // X-Frame-Options and Content-Security-Policy frame-ancestors. A host that sends
+  // SAMEORIGIN, DENY or a frame-ancestors list without us gets no frame at all.
+  const FRAME_OK = {
+    "ocw.mit.edu": 1,
+    "openstax.org": 1,
+    "celestrak.org": 1,
+    "aerospaceweb.org": 1
+  };
+  function embedUrl(r) {
+    if (!r.free) return null;
+    return FRAME_OK[hostOf(r.url)] ? r.url : null;
+  }
+
+  function slugify(s) {
+    return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  }
+  REFERENCES.forEach(r => { r.slug = slugify(r.title); });
+  window.PERIAPSIS_REFS = REFERENCES;
+  const bySlug = {};
+  REFERENCES.forEach(r => { if (!bySlug[r.slug]) bySlug[r.slug] = r; });
+
+  function buildToggle() {
+    toggleEl.innerHTML = "";
+    LANGUAGES.forEach(l => {
+      const b = document.createElement("button");
+      b.textContent = l.label;
+      b.dataset.lang = l.code;
+      if (l.code === mode) b.classList.add("active");
+      b.addEventListener("click", () => {
+        mode = l.code;
+        try { localStorage.setItem("periapsis-lang", mode); } catch (e) {}
+        render();
+        route();
+      });
+      toggleEl.appendChild(b);
+    });
+  }
+
+  function applyStaticStrings() {
+    const bi = isBilingual();
+    document.querySelectorAll("[data-i18n]").forEach(el => {
       const s = UI[el.dataset.i18n];
       if (!s) return;
       el.innerHTML = s.en + (bi && s.ar ? '<span class="ar" dir="rtl">' + s.ar + "</span>" : "");
@@ -214,6 +312,30 @@
         (frame ? '<a class="btn" href="#reader">' + both(UI.readHere) + "</a>" : "") +
         (r.slug === "astronomy-2e" ? '<a class="btn primary" href="#/read/ga-big-picture">' + (bi ? 'اقرأه بالعربي والإنجليزي <span class="ar" dir="rtl">Read it in Arabic and English</span>' : "Read it in Arabic and English") + "</a>" : "") +
       "</div>" +
+      (r.slug === "astronomy-2e" ? (function () {
+        const chs = ((window.PERIAPSIS_CATALOG || {}).chapters || []);
+        if (!chs.length) return "";
+        const groups = {};
+        chs.forEach(function (x) {
+          const k = String(x.num).split(".")[0];
+          (groups[k] = groups[k] || []).push(x);
+        });
+        const body = Object.keys(groups).map(function (k) {
+          const rows = groups[k].map(function (x) {
+            const label = x.num + " " + x.title.en;
+            return x.status === "live"
+              ? '<li><a href="#/read/' + x.id + '">' + label + "</a></li>"
+              : '<li class="off">' + label + "</li>";
+          }).join("");
+          return '<div class="ch-group"><h3>' + (bi ? "الفصل " + k : "Chapter " + k) + "</h3><ul>" + rows + "</ul></div>";
+        }).join("");
+        const live = chs.filter(function (x) { return x.status === "live"; }).length;
+        return '<section class="chapters"><h2>' + (bi ? "الفصول <span class=\"ar\" dir=\"rtl\">Chapters</span>" : "Chapters") +
+          "</h2><p class=\"d-desc\">" + (bi
+            ? live + " من " + chs.length + " فصلًا مترجمًا ومنشورًا، بالعربية والإنجليزية جنبًا إلى جنب."
+            : live + " of " + chs.length + " chapters translated and live, English with Arabic beside it.") +
+          "</p>" + body + "</section>";
+      })() : "") +
       (frame ?
         '<section class="reader" id="reader">' +
           '<div class="reader-bar"><span>' + both(UI.readerNote) + "</span>" +
