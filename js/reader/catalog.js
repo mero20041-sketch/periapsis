@@ -29,6 +29,7 @@ window.PERIAPSIS_CATALOG = {
     { id: "ga-molecular-emission", num: "4.5", title: { en: "Molecular Emission and Absorption", ar: "الانبعاث والامتصاص الجزيئي" }, status: "live", words: 1629, paras: 16 },
     { id: "ga-thermal-radiation", num: "4.6", title: { en: "Thermal Radiation", ar: "الإشعاع الحراري" }, status: "live", words: 270, paras: 2 },
     { id: "ga-doppler", num: "4.7", title: { en: "The Doppler Effect", ar: "تأثير دوبلر" }, status: "live", words: 493, paras: 4 },
-    { id: "ga-basic-optics", num: "5.1", title: { en: "Basic Optics", ar: "البصريات الأساسية" }, status: "live", words: 483, paras: 9 }
+    { id: "ga-basic-optics", num: "5.1", title: { en: "Basic Optics", ar: "البصريات الأساسية" }, status: "live", words: 483, paras: 9 },
+    { id: "ga-optical-telescopes", num: "5.2", title: { en: "Optical Telescopes", ar: "التلسكوبات البصرية" }, status: "live", words: 380, paras: 7 }
   ]
 };
