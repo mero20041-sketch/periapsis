@@ -31,6 +31,7 @@ window.PERIAPSIS_CATALOG = {
     { id: "ga-doppler", num: "4.7", title: { en: "The Doppler Effect", ar: "تأثير دوبلر" }, status: "live", words: 493, paras: 4 },
     { id: "ga-basic-optics", num: "5.1", title: { en: "Basic Optics", ar: "البصريات الأساسية" }, status: "live", words: 483, paras: 9 },
     { id: "ga-optical-telescopes", num: "5.2", title: { en: "Optical Telescopes", ar: "التلسكوبات البصرية" }, status: "live", words: 380, paras: 7 },
-    { id: "ga-other-wavelengths", num: "5.3", title: { en: "Telescopes of Other Wavelengths", ar: "تلسكوبات الأطوال الموجية الأخرى" }, status: "live", words: 453, paras: 10 }
+    { id: "ga-other-wavelengths", num: "5.3", title: { en: "Telescopes of Other Wavelengths", ar: "تلسكوبات الأطوال الموجية الأخرى" }, status: "live", words: 453, paras: 10 },
+    { id: "ga-neutrino-telescopes", num: "5.4", title: { en: "Neutrino Telescopes", ar: "تلسكوبات النيوترينو" }, status: "live", words: 94, paras: 2 }
   ]
 };
