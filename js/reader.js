@@ -19,6 +19,26 @@
   };
   const chOf = id => (window.PERIAPSIS_CHAPTERS || {})[id];
   const cat = () => window.PERIAPSIS_CATALOG || { chapters: [] };
+// One data file per chapter (js/reader/<id>.js) plus the book index (js/reader/catalog.js).
+(function () {
+  const KEY = "periapsis-reader";
+  let prefs = { ar: true, swap: false, fs: 18 };
+  try { Object.assign(prefs, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) {} };
+  // Chapter files carry the same version as the rest of the site, so a chapter that
+  // changes gets a new URL and a cached browser cannot serve the old one. The version
+  // is read from the catalog script tag index.html loads, which is the one place it
+  // is written; the fallback only matters if that tag ever loses its query string.
+  const assetVersion = () => {
+    try {
+      const s = document.querySelector('script[src*="js/reader/catalog.js"]');
+      const m = s && s.src.match(/[?&]v=([^&#]+)/);
+      if (m) return m[1];
+    } catch (e) {}
+    return (window.PERIAPSIS_CATALOG && window.PERIAPSIS_CATALOG.version) || "9";
+  };
+  const chOf = id => (window.PERIAPSIS_CHAPTERS || {})[id];
+  const cat = () => window.PERIAPSIS_CATALOG || { chapters: [] };
   const lbl = (o, bi) => o ? o.en + (bi && o.ar ? ' <span class="ar" dir="rtl">' + o.ar + "</span>" : "") : "";
 
   function figHtml(f, bi) {
@@ -54,9 +74,12 @@
       return;
     }
     const c = cat(), src = ch.source || {};
-    const toc = (c.chapters || []).map(x => x.status === "live"
-      ? '<a href="#/read/' + x.id + '">' + x.num + " " + x.title.en + "</a>"
-      : '<span class="off" title="queued">' + x.num + " " + x.title.en + "</span>").join("");
+    const toc = (c.chapters || []).map(x => {
+      const cur = x.id === ch.id ? ' class="cur" aria-current="page"' : '';
+      return x.status === "live"
+        ? '<a' + cur + ' href="#/read/' + x.id + '">' + x.num + " " + x.title.en + "</a>"
+        : '<span class="off" title="queued">' + x.num + " " + x.title.en + "</span>";
+    }).join("");
 
     el.innerHTML =
       '<a class="back" href="#/ref/astronomy-2e">&#8592; ' +
@@ -76,7 +99,12 @@
         '<button data-act="swap">' + (bi ? 'اقلب الاتجاه <span class="en">Swap columns</span>' : "Swap columns") + "</button>" +
         '<span class="fs"><button data-act="minus" aria-label="Smaller text">A&minus;</button><button data-act="plus" aria-label="Larger text">A+</button></span>' +
       "</div>" +
-      '<nav class="read-toc" aria-label="Chapters">' + toc + "</nav>" +
+      '<details class="read-toc-mini">' +
+        '<summary><span class="mini-cur">' + ch.num + " " + ch.title.en + '</span>' +
+          '<span class="chev" aria-hidden="true">&#9662;</span></summary>' +
+        '<nav class="read-toc" aria-label="Chapters">' + toc + "</nav>" +
+      "</details>" +
+      '<nav class="read-toc read-toc-wide" aria-label="Chapters">' + toc + "</nav>" +
       (ch.sections || []).map(s =>
         '<section class="sec" id="s-' + s.id + '">' +
           '<h2><span class="num">' + s.num + "</span> " + lbl(s.title, bi) + "</h2>" +
